@@ -1,8 +1,8 @@
 class Soloknuckle < Formula
   desc "Production hygiene CLI and local MCP server for AI-assisted development"
   homepage "https://github.com/z99wE/soloknuckle"
-  url "https://registry.npmjs.org/soloknuckle/-/soloknuckle-1.3.5.tgz"
-  sha256 "4f6678c6991912a20212a2ac94783135a16c70d180edcb9f797a974a73aa4ed0"
+  url "https://registry.npmjs.org/soloknuckle/-/soloknuckle-1.3.6.tgz"
+  sha256 "449370e3bf7099628d08de19f925a6324dd77981b1535e4d1cd671342986d29b"
   license "ISC"
   depends_on "node@20"
 
